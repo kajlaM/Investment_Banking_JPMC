@@ -1,0 +1,15 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# Office Temporary / Lock Files
+~$*
+~$*.docx
+~$*.xlsx
+
+# Local Python Environment (if any)
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
